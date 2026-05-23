@@ -1,0 +1,6 @@
+.DS_Store
+screen_good_faces
+*.dSYM/
+feedback/preferences.csv
+__pycache__/
+*.pyc
